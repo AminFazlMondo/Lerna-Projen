@@ -73,11 +73,11 @@ importers:
         specifier: 5.9.x
         version: 5.9.78(supports-color@8.1.1)
       mise-projen:
-        specifier: ^0.0.55
-        version: 0.0.55(constructs@10.8.1)(projen@0.105.19(constructs@10.8.1))
+        specifier: ^0.0.56
+        version: 0.0.56(constructs@10.8.1)(projen@0.105.21(constructs@10.8.1))
       projen:
-        specifier: ^0.105.19
-        version: 0.105.19(constructs@10.8.1)
+        specifier: ^0.105.21
+        version: 0.105.21(constructs@10.8.1)
       ts-jest:
         specifier: ^29.4.15
         version: 29.4.15(@babel/core@7.29.0(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@24.19.4)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@24.19.4)(typescript@5.9.3)))(typescript@5.9.3)
@@ -2321,8 +2321,8 @@ packages:
     resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mise-projen@0.0.55:
-    resolution: {integrity: sha512-pn8XszFhvjAV0ggZuIWsYLRE2oA7Z/190W0j/dOKLcQP1Mw6frlAz6mDBzF/BJIXpDCtd1xGidBEAPZsPQZvjg==}
+  mise-projen@0.0.56:
+    resolution: {integrity: sha512-gprvQn/u9aMQ+W6e604RhXdDoKElekGrqK3xKfVQuIpVFJVCtbhKQLf+TgSogXCU8fPKJYBqIyTcDdhT1hsfAw==}
     engines: {node: '>= 24.0.0'}
     peerDependencies:
       constructs: '>=10.5.0'
@@ -2519,8 +2519,8 @@ packages:
     resolution: {integrity: sha512-byhRAPguVKMQIj4kjJwJ5lAskVhfuiSdiYl/aLTWpgkGEmic2jYhJh1yE9ih8Ox44Xg9ccCT11/S6QrzSJuNrg==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  projen@0.105.19:
-    resolution: {integrity: sha512-AOGl3i//kOrKLhqm15veHuAPLjO8QWMHY/PURqF64dFeXF1ZhDWaImTmiOfxVFgq6MLZmo111VJe+HHALSOkTA==}
+  projen@0.105.21:
+    resolution: {integrity: sha512-gLChKeD+talpwt7vnuUSh/xxwksez3I14kTaWIyPrsScjXGkl3ZeYvuHgrcNITHajzxsgDbaWfz0YZN6KzWeXg==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -5737,10 +5737,10 @@ snapshots:
 
   minipass@7.1.3: {}
 
-  mise-projen@0.0.55(constructs@10.8.1)(projen@0.105.19(constructs@10.8.1)):
+  mise-projen@0.0.56(constructs@10.8.1)(projen@0.105.21(constructs@10.8.1)):
     dependencies:
       constructs: 10.8.1
-      projen: 0.105.19(constructs@10.8.1)
+      projen: 0.105.21(constructs@10.8.1)
 
   mkdirp@1.0.4: {}
 
@@ -5924,7 +5924,7 @@ snapshots:
       '@jest/schemas': 30.5.0
       ansi-styles: 5.2.0
 
-  projen@0.105.19(constructs@10.8.1):
+  projen@0.105.21(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
