@@ -73,8 +73,8 @@ importers:
         specifier: 5.9.x
         version: 5.9.81(supports-color@8.1.1)
       mise-projen:
-        specifier: ^0.0.72
-        version: 0.0.72(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1))
+        specifier: ^0.0.73
+        version: 0.0.73(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1))
       projen:
         specifier: ^0.105.46
         version: 0.105.46(constructs@10.8.1)
@@ -2336,8 +2336,8 @@ packages:
     resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mise-projen@0.0.72:
-    resolution: {integrity: sha512-l/Ia/7LR5r/Vk1ksPvsQuR8vZ285LBPq+epecIdIl8I2OnsP0cC5Zbg9r0RSxXBN6h7UPUKztTzGV0BmO1OCzA==}
+  mise-projen@0.0.73:
+    resolution: {integrity: sha512-MEau4BCNQdR4asjPxL05iOjYP5U7OJK9ieb3Cd+ViyEf79OOCwzt15aMY0+6Swe8e9N/CtsUEZaOh++XaJ72eQ==}
     engines: {node: '>= 24.0.0'}
     peerDependencies:
       constructs: '>=10.5.0'
@@ -5774,7 +5774,7 @@ snapshots:
 
   minipass@7.1.3: {}
 
-  mise-projen@0.0.72(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1)):
+  mise-projen@0.0.73(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1)):
     dependencies:
       constructs: 10.8.1
       projen: 0.105.46(constructs@10.8.1)
