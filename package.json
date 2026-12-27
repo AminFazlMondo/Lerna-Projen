@@ -62,7 +62,7 @@
     "jsii-rosetta": "5.9.x",
     "mise-projen": "^0.0.73",
     "projen": "^0.105.46",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
