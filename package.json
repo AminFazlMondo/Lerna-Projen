@@ -56,19 +56,19 @@
     "jest": "^30.5.2",
     "jest-junit": "^17",
     "jsii": "5.9.x",
-    "jsii-diff": "^1.501.0",
+    "jsii-diff": "^1.501.1",
     "jsii-docgen": "^10.5.0",
     "jsii-pacmak": "^1.145.0",
     "jsii-rosetta": "5.9.x",
     "mise-projen": "^0.0.76",
-    "projen": "^0.105.49",
+    "projen": "^0.105.50",
     "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "constructs": "^10.8.1",
-    "projen": "^0.105.49"
+    "projen": "^0.105.50"
   },
   "dependencies": {
     "commander": "^11.1.0",
